@@ -9,7 +9,7 @@ Welcome to the hello-world wiki!
 - ほげほげ３
 ## 対策の具体例
 ### ほげほげ１に対する対策例（<-端的なタイトルを設定してください）
-ほげほげほげほげほげほげほげ[^注釈１]ほげ。
+ほげほげほげほげほげほげほげ<sup>[1](#1)</sup>ほげ。
 ほげほげほげほげほげほげほげほげ。
 ```xml:manifest.xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -60,6 +60,8 @@ Welcome to the hello-world wiki!
 [リンク３のテキスト][リンク３]
 [リンク３]: http://hogehoge3
 ###注釈
+##### 1
+ほげほげ
 [^注釈１]: ほげほげほげ１
 [^注釈２]: ほげほげほげ２
 [^注釈３]: ほげほげほげ３。[リンク４](http://hogehoge)
